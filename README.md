@@ -15,11 +15,6 @@ Six projects from my Fundamentals of Digital Media class at the University of Ci
 | 10.0 | [Student Depression Infographic](projects/student-depression-infographic.html) | Power BI | An infographic showing that depression doesn’t affect every group of university students at the same rate. |
 | 12.0 | [Portfolio Website Prototype](projects/portfolio-website-prototype.html) | Figma | A clickable prototype of a personal portfolio website, with Home, About, Projects, and a thank-you page. |
 
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/irhavens)
-- [GitHub](https://github.com/havensir)
-
 ---
 
-I built, tested, and checked everything on this site myself, with help from Claude, on the code. The design, projects, and reflections are my own work.
+<i>The projects were made with Canva, Photoshop, Illustrator, After Effects, Power BI, and Figma. I used Claude as a coding partner while building this site, but the design, decisions, and testing were all mine.</i>
