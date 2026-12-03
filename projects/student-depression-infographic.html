@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Depression Infographic | Isabella Havens</title>
+  <meta name="description" content="A Power BI infographic showing that depression doesn’t affect every group of university students at the same rate.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Playwrite+BE+VLG&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>:root { --accent: var(--c-10); }</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="wrap topbar">
+    <a class="meta meta--ink" href="../index.html#contents">&larr;&nbsp; All projects</a>
+    <a class="meta meta--ink" href="../index.html">Isabella Havens</a>
+    <nav aria-label="Main">
+      <a class="meta meta--ink" href="../index.html#contents">Contents</a>
+      <a class="meta meta--ink" href="https://www.linkedin.com/in/irhavens" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="meta meta--ink" href="https://github.com/havensir" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="wrap p-header">
+      <p class="spread__num meta meta--ink"><span class="bar"></span>No. 10 &middot; Lab 10.0 &middot; Data visualization</p>
+      <h1 class="serif p-title">Student Depression Infographic</h1>
+      <p class="p-lead">A Power BI infographic showing that depression doesn’t affect every group of university students at the same rate.</p>
+      <dl class="facts p-facts">
+        <div><dt class="meta">Type</dt><dd>Data visualization</dd></div>
+        <div><dt class="meta">Tool</dt><dd>Power BI</dd></div>
+        <div><dt class="meta">From</dt><dd>Lab 10.0</dd></div>
+        <div><dt class="meta">Date</dt><dd>October 2026</dd></div>
+      </dl>
+    </section>
+
+    <div class="p-hero">
+      <div class="p-hero__panel"><img src="../assets/images/student-depression-infographic.png" alt="Power BI infographic titled Grades, money, and relationships: who’s most at risk for depression?"></div>
+    </div>
+
+    <div class="wrap p-body">
+      <section class="p-section">
+        <div class="p-section__label"><p class="meta">01 &middot; The idea</p><h2 class="serif">The story behind it</h2></div>
+        <div class="p-section__content">
+          <p>Around 1 in 4 students in this dataset reported depression. I wanted to show that this number isn’t the same for everyone, so I compared students by GPA, family income, and relationship status to look for patterns you wouldn’t see from the overall rate alone.</p>
+          <p class="note">These patterns show associations, not proof that any one factor causes depression.</p>
+          <p><a class="link" href="https://www.kaggle.com/datasets/mkhoirulmustaqim/student-depression-detection-dataset" target="_blank" rel="noopener">View the dataset on Kaggle &nearr;</a></p>
+        </div>
+      </section>
+
+      <section class="p-section">
+        <div class="p-section__label"><p class="meta">02 &middot; Process</p><h2 class="serif">How I made it</h2></div>
+        <div class="p-section__content">
+          <ol class="steps">
+            <li><span class="steps__num">01</span><div><h3>Chose the variables</h3><p>I focused on depression status, GPA, family income, and relationship status, since they let me compare different groups of students.</p></div></li>
+            <li><span class="steps__num">02</span><div><h3>Built the calculations</h3><p>I wrote a DAX measure to calculate the depression rate for each group, and a calculated column to sort GPA into ranges.</p></div></li>
+            <li><span class="steps__num">03</span><div><h3>Designed for the takeaway</h3><p>I highlighted the group with the highest rate in purple and kept the rest gray, and wrote each chart title as the main takeaway.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- To add process images, uncomment this block and replace the file names:
+      <div class="gallery">
+        <figure><img src="../assets/images/your-image-1.jpg" alt="Describe the image"><figcaption>One short line about what this shows.</figcaption></figure>
+        <figure><img src="../assets/images/your-image-2.jpg" alt="Describe the image"><figcaption>One short line about what this shows.</figcaption></figure>
+      </div>
+      -->
+
+      <section class="p-section">
+        <div class="p-section__label"><p class="meta">03 &middot; Reflection</p><h2 class="serif">What I learned</h2></div>
+        <div class="p-section__content">
+          <p class="quote">&ldquo;Using one color to highlight a certain area really helps tell the story with the data.&rdquo;</p>
+          <p>This project taught me how important it is to choose charts that complement each other and fit the type of data, so they actually tell a story together. I’ve always loved turning data into dashboards and visualizations, because it takes information that’s hard to understand as just numbers and makes it something people can understand in a matter of seconds. It also taught me a lot about the story behind the data itself, which was student depression.</p>
+        </div>
+      </section>
+
+      <nav class="prevnext" aria-label="More projects">
+        <a href="animated-name.html" style="--accent: var(--c-09)"><span class="bar"></span><span class="meta">&larr; Previous</span><span class="serif">09&nbsp; Animated Name</span></a>
+        <a class="next" href="portfolio-website-prototype.html" style="--accent: var(--c-12)"><span class="bar"></span><span class="meta">Next &rarr;</span><span class="serif">12&nbsp; Portfolio Website Prototype</span></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="p-footer">
+    <div class="wrap">
+      <a href="../index.html#contents">&larr; Back to all projects</a>
+      <nav aria-label="Social">
+        <a href="https://www.linkedin.com/in/irhavens" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+        <a href="https://github.com/havensir" target="_blank" rel="noopener">GitHub &nearr;</a>
+      </nav>
+      <p class="meta">&copy; 2026 Isabella Havens</p>
+    </div>
+  </footer>
+</body>
+</html>
