@@ -2,24 +2,24 @@
 
 Six projects from my Fundamentals of Digital Media class at the University of Cincinnati.
 
-## What's in here
+**View the site:** <https://havensir.github.io/digital-media-portfolio/>
 
-- `index.html`: the main page (cover, contents, and a preview of each project)
-- `projects/`: one page per project, all using the same layout
-- `css/styles.css`: every style for the whole site. Project colors are at the top under `:root`.
-- `assets/images/`: project images
-- `assets/video/`: `animated-name.mp4`, the Lab 9 animation. It plays on the project page, and the home page shows its final frame as a still image.
+## Projects
 
-## Publish on GitHub Pages
+| Lab | Project | Tool | What it is |
+| --- | --- | --- | --- |
+| 2.0 | [Books & Baked Goods](projects/books-baked-goods.html) | Canva | A social media graphic for a campus club event that feels cozy and welcoming while still looking professional. |
+| 3.0 | [Fruit Photo Retouch](projects/fruit-photo-retouch.html) | Photoshop | A photo edit that makes the fruit the clear focal point, with stronger color that still looks natural. |
+| 4.0 | [Personal Logo](projects/personal-logo.html) | Illustrator | A lowercase “ih” monogram that works as one complete mark and scales to any size. |
+| 9.0 | [Animated Name](projects/animated-name.html) | After Effects | An animated version of my name, made as a possible intro for my website. |
+| 10.0 | [Student Depression Infographic](projects/student-depression-infographic.html) | Power BI | An infographic showing that depression doesn’t affect every group of university students at the same rate. |
+| 12.0 | [Portfolio Website Prototype](projects/portfolio-website-prototype.html) | Figma | A clickable prototype of a personal portfolio website, with Home, About, Projects, and a thank-you page. |
 
-1. Create a new public repo on GitHub, for example `digital-media-portfolio`.
-2. Upload everything in this folder (keep the folder structure).
-3. In the repo, go to **Settings → Pages**. Under "Branch," choose `main` and `/ (root)`, then save.
-4. After a minute or two, the site is live at `https://havensir.github.io/digital-media-portfolio/`.
+## Connect
 
-## Editing tips
+- [LinkedIn](https://www.linkedin.com/in/irhavens)
+- [GitHub](https://github.com/havensir)
 
-- **Change text:** open the page's `.html` file and edit the words between the tags.
-- **Swap an image:** replace the file in `assets/images/` with a new one using the same name.
-- **Change a project's color:** edit its `--c-XX` value at the top of `css/styles.css`.
-- **Add process images:** each project page without a gallery has a commented-out gallery block you can uncomment and fill in.
+---
+
+I built, tested, and checked everything on this site myself, with help from Claude, on the code. The design, projects, and reflections are my own work.
